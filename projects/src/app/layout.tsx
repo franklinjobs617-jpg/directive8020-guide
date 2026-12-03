@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { Inspector } from "react-dev-inspector";
+import { AdventCalendarBanner } from "@/components/advent-calendar-banner";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 // ✅ REMOVED: NanoBananasBanner — 外链跳转到 nanobananas.me 破坏站点完整性，AdSense 审核减分
@@ -115,6 +116,7 @@ gtag('config', 'G-1K6LQQSKHV', {
         </Script>
 
         {isDev && <Inspector />}
+        <AdventCalendarBanner />
         <SiteHeader />
         {/* ✅ REMOVED: <NanoBananasBanner /> */}
         <main className="flex-1">{children}</main>
