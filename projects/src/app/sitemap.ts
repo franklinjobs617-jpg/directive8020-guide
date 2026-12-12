@@ -134,7 +134,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
  ...gameSubPages(voidlingBound, 0.7, '2026-06-10'),
  ...gameSubPages(lunaAbyss),
  ...gameSubPages(sellLemons, 0.72, '2026-06-12'),
- ...gameSubPages(fearsToFathom, 0.7, '2026-06-11'),
+ ...gameSubPages(fearsToFathom, 0.7, '2026-06-11').map((entry) =>
+  entry.url === `${BASE_URL}/games/fears-to-fathom/length`
+   ? { ...entry, lastModified: '2026-12-12' }
+   : entry,
+ ),
  ...gameSubPages(growAGarden2, 0.72, '2026-06-15'),
  ...gameSubPages(spacecraft, 0.68, '2026-06-17'),
  ...gameSubPages(cursemark, 0.68, '2026-06-17'),
