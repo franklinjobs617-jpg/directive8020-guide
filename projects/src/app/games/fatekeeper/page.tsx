@@ -149,6 +149,9 @@ export default function FatekeeperHubPage() {
 
  <section id="start-here" className="my-10">
  <h2 className="mb-4 text-xl font-bold text-foreground">Start Here by Need</h2>
+ <p className="mb-4 text-sm leading-relaxed">
+ Finished the first area? <Link href="/games/fatekeeper/roadmap" className="font-semibold underline underline-offset-4">Check the Fatekeeper roadmap</Link> for returning players, including controller support, Arena Mode and the next campaign update.
+ </p>
  <ArticleImage
  src={fatekeeperImages.siteWorldPoster}
  alt="Fatekeeper guide hub handcrafted world image"
