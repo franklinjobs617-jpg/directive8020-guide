@@ -530,6 +530,10 @@ export default function BestFreeGamesPage() {
           beginner-friendliness. No pay-to-win, no bait-and-switch, no gacha traps.
         </p>
 
+        <p className="mb-6 text-sm leading-relaxed">
+          Playing on your own with limited drive space? Try these <Link href="/free-single-player-games-steam" className="font-semibold underline underline-offset-4">five free single-player Steam games that need 1 GB or less</Link>.
+        </p>
+
         <div className="mb-8 overflow-hidden rounded-lg border border-border bg-mist/30 p-4">
           <p className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground mb-2">How We Picked</p>
           <ul className="space-y-1.5 text-sm text-foreground">

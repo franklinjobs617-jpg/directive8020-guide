@@ -18,6 +18,7 @@ const quickAnswerRows = [
 ];
 
 const guideMap = [
+ ['/games/fears-to-fathom/chapters-in-order', 'All Fears to Fathom Chapters in Order', 'See where Scratch Creek fits in the series, which episodes work solo and what the Steam bundle includes.'],
  ['/games/fears-to-fathom/co-op-guide', 'Can You Play Alone? + Co-op Guide', 'The first page to read: solo mode, online co-op, AI partner, split-screen, crossplay, disconnects, and partner setup.'],
  ['/games/fears-to-fathom/walkthrough', 'Full Walkthrough', 'Chapter route, puzzle notes, story choices, co-op pacing, and recovery points for a cleaner first run.'],
  ['/games/fears-to-fathom/all-endings', 'All Endings', 'Ending requirements, choice points, replay route, and what to check before starting a second run.'],

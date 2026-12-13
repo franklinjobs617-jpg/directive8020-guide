@@ -51,6 +51,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const today = '2026-07-03';
 
  const staticPages: MetadataRoute.Sitemap = [
+ { url: `${BASE_URL}/games/fears-to-fathom/chapters-in-order`, lastModified: '2026-12-13', changeFrequency: 'weekly', priority: 0.68 },
+ { url: `${BASE_URL}/free-single-player-games-steam`, lastModified: '2026-12-13', changeFrequency: 'weekly', priority: 0.68 },
+ { url: `${BASE_URL}/games/the-mound-omen-of-cthulhu/crossplay`, lastModified: '2026-12-13', changeFrequency: 'weekly', priority: 0.68 },
+ { url: `${BASE_URL}/games/fatekeeper/roadmap`, lastModified: '2026-12-13', changeFrequency: 'weekly', priority: 0.68 },
+ { url: `${BASE_URL}/games/enginefall/ps5-xbox-crossplay-invites`, lastModified: '2026-12-13', changeFrequency: 'weekly', priority: 0.68 },
  { url: BASE_URL, lastModified: today, changeFrequency: 'daily', priority: 1.0 },
  { url: `${BASE_URL}/guides`, lastModified: today, changeFrequency: 'daily', priority: 0.9 },
  { url: `${BASE_URL}/games`, lastModified: today, changeFrequency: 'weekly', priority: 0.8 },

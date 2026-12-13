@@ -115,8 +115,7 @@ export default function TheMoundHubPage() {
       <section id="guide-map" className="my-10">
         <h2 className="mb-4 text-xl font-bold text-foreground">Guide Map</h2>
         <p className="mb-4 text-sm leading-relaxed text-muted-foreground">
-          This hub is starting with launch-day facts. More coverage — expedition tips, sanity mechanics, and
-          weapon loadouts — is planned once the game is out and specific systems are confirmed.
+          Playing on different platforms? <Link className="font-semibold text-foreground underline underline-offset-4" href="/games/the-mound-omen-of-cthulhu/crossplay">Set up crossplay and join a private lobby</Link> with friends on PC, PS5 or Xbox Series X/S.
         </p>
         <div className="grid gap-4 sm:grid-cols-2">
           {theMoundOmenOfCthulhu.guideLinks.map((guide) => (

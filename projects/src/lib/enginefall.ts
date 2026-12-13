@@ -475,7 +475,7 @@ export const enginefallPages = {
  playtest: {
   title: 'Enginefall Playtest 2026 - Dates, Demo Access & How to Get a Key',
   description:
-    'The Enginefall June 2026 playtest and demo are live. Here\u2019s how to get Steam access, whether you need a key, where to join Discord, and what is still not final.',
+    'Check Enginefall playtest dates, how Steam access and keys worked in December 2026, and where to find new rounds after the June demo.',
  canonical: '/games/enginefall-playtest',
  label: 'Playtest',
  heroImage: enginefallImages.screenshot1,
@@ -494,32 +494,38 @@ export const enginefallPages = {
  'Playtest FAQ content should separate dates, access routes, keys, Discord, and player-count questions from final launch assumptions.',
   blufTitle: 'Quick Playtest Answer',
   bluf: [
-    'The Enginefall June 2026 playtest and demo are active. Steam is the official access route. Discord helps with updates and support. Avoid third-party key claims. This guide explains the exact dates, how Steam access works, and whats not final yet.',
-    versionParagraph,
+    'The June 2026 open playtest and demo have ended. Red Rover scheduled a separate closed community test for December 10–14, 2026 on Steam, with servers in North America and Europe.',
+    'For the next round, check the latest Enginefall announcement on Steam before downloading a build or looking for a key.',
   ],
  quickFacts: [
- ['Main window', 'Official and media wording centers the June 2026 access period around June 8-22.', 'working'],
- ['Playtest wording', 'The June 8 official post names June 8-14 for open playtest access.', 'verified'],
- ['Demo wording', 'The same post names June 11-22 for demo access.', 'verified'],
+ ['December 2026', 'Red Rover scheduled the closed community test for December 10–14.', 'verified'],
+ ['June playtest', 'Open playtest access ran June 8–14, 2026.', 'verified'],
+ ['June demo', 'The Steam Next Fest demo ran June 11–22, 2026.', 'verified'],
  ['Access source', 'Steam is the official place to request or enter access when available.', 'verified'],
  ['Discord role', 'Discord is useful for support, announcements, and feedback, not a guaranteed key source.', 'working'],
  ['Final content?', 'No. Playtest and demo content should be treated as development builds.', 'verified'],
  ],
  answerTitle: 'How do you access the Enginefall playtest?',
  answer:
- 'Use the Steam store page and official Enginefall channels. The June 2026 public access window is described around June 8-22, with official post wording separating open playtest and demo dates. Discord can help with updates and support, but it should not be described as a guaranteed key source.',
+ 'For the December test, returning players who had redeemed a key kept access. New players could claim a free key through Enginefall Rewards and activate it in the Steam desktop client. A request on the Steam store page alone carried no guarantee of entry.',
  intentRows: [
  {
  query: 'enginefall playtest dates',
- answer: 'Use June 8-22 as the broad June 2026 window, with specific official posts separating playtest and demo dates.',
+ answer: 'The December 10–14 closed test was a separate round from the June 2026 demo.',
  href: '#dates',
  label: 'Dates',
  },
  {
  query: 'enginefall playtest key',
- answer: 'Steam access is the official route. Avoid third-party key claims unless verified by the developer.',
+ answer: 'The December test was free. Check the official test announcement before claiming a key.',
  href: '#access',
  label: 'Access',
+ },
+ {
+ query: 'Can a friend on PS5 or Xbox join my Enginefall playtest?',
+ answer: 'Check platform eligibility and learn how a Steam test invitation differs from an in-game party invite.',
+ href: '/games/enginefall/ps5-xbox-crossplay-invites',
+ label: 'Playing together',
  },
  {
  query: 'enginefall discord',
@@ -544,23 +550,21 @@ export const enginefallPages = {
  sections: [
  {
  id: 'dates',
- title: 'June 2026 Dates Without Hiding the Conflict',
+ title: 'Enginefall Playtest Dates in 2026',
  image: enginefallImages.header,
  imageAlt: 'Enginefall official Steam header for June 2026 playtest timing',
  caption:
- 'The safest date answer acknowledges that official posts use overlapping but not identical wording.',
+ 'The June demo and December closed test had different access rules.',
  paragraphs: [
- 'The Enginefall June 2026 playtest uses slightly different dates across official sources. The official June 8 post says open playtest runs June 8-14 and demo runs June 11-22. The earlier date-change post uses June 8-22. PCGamesN and GamingTrend also frame the public test around June 8-22.',
- 'The broader access period is June 8-22. You may see either date range on different platforms — this is normal. The key dates: playtest access June 8-14, demo access June 11-22.',
+ 'The June 8 announcement listed June 8–14 for the open playtest and June 11–22 for the demo. The earlier notice grouped both periods under June 8–22.',
+ 'Red Rover announced the December community test on December 3. Players who already had access could return, and the team enabled friend invites for that round.',
  'Playtest windows can shift and demo buttons may appear or disappear. Always check the live Steam page for real-time access status.',
- versionParagraph,
  ],
- tableHeadings: ['Date wording', 'Source-aware answer', 'User action'],
+ tableHeadings: ['Dates in 2026', 'Event', 'Access'],
  rows: [
- ['June 8-14', 'Official June 8 post names this as the open playtest span.', 'Check Steam access during the playtest period.'],
- ['June 11-22', 'Official June 8 post names this as demo availability.', 'Use the Steam Next Fest demo window when visible.'],
- ['June 8-22', 'Official date-change and media coverage use this broader framing.', 'Treat this as the public June access window.'],
- ['After June 22', 'Access may end or change after the demo window.', 'Do not trust outdated key or password posts.'],
+ ['June 8–14', 'Open playtest', 'This window has ended.'],
+ ['June 11–22', 'Steam Next Fest demo', 'The demo period has ended.'],
+ ['December 10–14', 'Closed community playtest', 'Steam access or a free key through Enginefall Rewards.'],
  ],
  },
  {
@@ -580,7 +584,7 @@ export const enginefallPages = {
  ['Do I need a key?', 'Use Steam or official announcements as the source of truth.', 'Third-party key claims can be stale or unsafe.'],
  ['Is Discord required?', 'No official checked source makes Discord the only access route.', 'Do not treat community membership as guaranteed access.'],
  ['What is server password?', 'Likely friction from private or timed test access.', 'Avoid posting passwords unless officially public.'],
- ['Can I review the build?', 'You can discuss impressions, but the build is not final.', 'Avoid final verdict language.'],
+ ['Can I share footage?', 'Red Rover prohibited streaming, recording and sharing footage of the December closed test.', 'Check the rules for each round.'],
  ],
  },
  {
@@ -592,13 +596,13 @@ export const enginefallPages = {
  'The official blog repeatedly points players toward Discord for support and feedback during testing.',
  paragraphs: [
  'Discord is where the Enginefall team posts updates, handles bug reports, collects feedback, and manages the playtest community. If you are stuck, confused by access, or unsure if a bug is known, join the official Discord.',
- 'Use Discord for: announcement updates, bug report channels, surveys, player feedback, clip sharing, and finding teammates. Discord is NOT a guaranteed key source, a replacement for Steam access, or final documentation for launch mechanics.',
- 'If you hit a bug: note what happened, where it happened, whether you can reproduce it, and attach screenshots or clips. For balance feedback: explain what system felt wrong and why, rather than just venting. Structured reports get faster fixes.',
+ 'Use Discord to check announcements, find teammates and share written feedback. Joining the server does not guarantee access.',
+ 'If you hit a bug, describe what happened, where it happened and how to reproduce it. Follow the disclosure rules for your test before sharing any material.',
  ],
  tableHeadings: ['Discord use', 'Good for', 'Not good for'],
  rows: [
  ['Announcements', 'Checking test updates and official posts.', 'Replacing the Steam store page.'],
- ['Bug reports', 'Sharing reproduction steps, screenshots, and clips.', 'Posting vague complaints with no context.'],
+ ['Bug reports', 'Describing where a problem occurred and how to reproduce it.', 'Posting vague complaints with no context.'],
  ['Feedback', 'Explaining confusing systems and balance pain points.', 'Treating playtest balance as final.'],
  ['Community', 'Finding discussion and group context.', 'Trusting every access claim from random users.'],
  ],
@@ -645,11 +649,13 @@ export const enginefallPages = {
  },
  ],
  faqs: [
- ...commonFaqs,
+ ...commonFaqs.map((faq) => faq.question === 'Is Enginefall released?'
+   ? { ...faq, answer: 'No. Steam lists 2027 as the planned PC release year. The 2026 playtests offered limited access to development builds.' }
+   : faq),
  {
  question: 'What are the Enginefall playtest dates?',
  answer:
- 'Official wording centers the June 2026 access window around June 8-22, with one official post separating June 8-14 open playtest access and June 11-22 demo access.',
+ 'Red Rover scheduled the closed test for December 10–14, 2026. The earlier open playtest ran June 8–14 and the demo ran June 11–22. Check Steam News for new dates.',
  },
  {
  question: 'Do I need an Enginefall playtest key?',
