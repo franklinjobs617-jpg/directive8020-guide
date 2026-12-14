@@ -61,6 +61,13 @@ const searchIntentRows = [
   label: "Status",
  },
  {
+  query: "DELTARUNE chapters in order",
+  answer:
+   "First-time players should go from Chapter 1 through Chapter 5. The chapter-order guide also explains demo saves, starting later, and what is still planned.",
+  href: "/games/deltarune/chapters-in-order",
+  label: "Play order",
+ },
+ {
   query: "DELTARUNE beginner guide",
   answer:
    "Start from Chapter 1, learn ACT, Spare, TP, equipment, saving, and when to avoid deep spoilers.",
