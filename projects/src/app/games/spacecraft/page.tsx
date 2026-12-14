@@ -59,6 +59,12 @@ const searchIntentRows = [
     label: "Release",
   },
   {
+    query: "SpaceCraft roadmap",
+    answer: "Major Update #2 is announced for December 15, 2026. Check the roadmap for Motherships, Season 2, ship trading, progression, and live-versus-announced status.",
+    href: "/games/spacecraft/roadmap",
+    label: "Roadmap",
+  },
+  {
     query: "SpaceCraft beginner guide",
     answer: "Complete the tutorial, mine basic ores, build a simple ship with Reactor Core and Mining Laser, and stay within 3 sectors of the starter zone.",
     href: "/games/spacecraft/beginner-guide",
