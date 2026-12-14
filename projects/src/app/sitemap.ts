@@ -51,6 +51,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const today = '2026-07-03';
 
  const staticPages: MetadataRoute.Sitemap = [
+ { url: `${BASE_URL}/games/deltarune/chapters-in-order`, lastModified: '2026-12-14', changeFrequency: 'weekly', priority: 0.68 },
+ { url: `${BASE_URL}/games/spacecraft/roadmap`, lastModified: '2026-12-14', changeFrequency: 'weekly', priority: 0.68 },
  { url: `${BASE_URL}/games/fears-to-fathom/chapters-in-order`, lastModified: '2026-12-13', changeFrequency: 'weekly', priority: 0.68 },
  { url: `${BASE_URL}/free-single-player-games-steam`, lastModified: '2026-12-13', changeFrequency: 'weekly', priority: 0.68 },
  { url: `${BASE_URL}/games/the-mound-omen-of-cthulhu/crossplay`, lastModified: '2026-12-13', changeFrequency: 'weekly', priority: 0.68 },
