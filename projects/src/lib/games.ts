@@ -302,6 +302,12 @@ export const zeroParades: GameConfig = {
  "Assignment progression, key decision points, skill checks, missable content, and route guidance.",
  },
  {
+ title: "Achievements & Trophy Guide",
+ href: "/games/zero-parades/achievements-trophy-guide",
+ description:
+ "Verified 61-achievement baseline, spoiler-light 100% route, save checkpoints, missable categories, and branch cleanup.",
+ },
+ {
  title: "Controller Support",
  href: "/games/zero-parades/controller-support",
  description:
@@ -762,6 +768,12 @@ export const starminer: GameConfig = {
  href: "/games/starminer/release-date",
  description:
  "Steam date, SteamDB unlock timing, Early Access status, Epic listing, language, platform, and live store checks.",
+ },
+ {
+ title: "Roadmap & Version Progress",
+ href: "/games/starminer/roadmap",
+ description:
+ "Official 2026 roadmap by version, Patch 8 release status, shipped systems, undated plans, and return-or-wait advice.",
  },
  {
  title: "Beginner Guide",

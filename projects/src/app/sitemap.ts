@@ -128,14 +128,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
  const gameSubs: MetadataRoute.Sitemap = [
  ...gameSubPages(projectMist),
  ...gameSubPages(thickAsThieves),
- ...gameSubPages(zeroParades),
+ ...gameSubPages(zeroParades).map((entry) =>
+  entry.url === `${BASE_URL}/games/zero-parades/achievements-trophy-guide`
+   ? { ...entry, lastModified: '2026-12-15' }
+   : entry,
+ ),
  ...gameSubPages(mechanicusII),
  ...gameSubPages(romestead),
  ...gameSubPages(paralives),
  ...gameSubPages(minaTheHollower),
  ...gameSubPages(firstLight007),
  ...gameSubPages(jumpKingQuest),
- ...gameSubPages(starminer),
+ ...gameSubPages(starminer).map((entry) =>
+  entry.url === `${BASE_URL}/games/starminer/roadmap`
+   ? { ...entry, lastModified: '2026-12-15' }
+   : entry,
+ ),
  ...gameSubPages(fatekeeper),
  ...gameSubPages(enginefall, 0.68, '2026-06-10'),
  ...gameSubPages(voidlingBound, 0.7, '2026-06-10'),
