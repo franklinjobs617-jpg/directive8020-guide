@@ -131,7 +131,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
  ...gameSubPages(zeroParades).map((entry) =>
   entry.url === `${BASE_URL}/games/zero-parades/achievements-trophy-guide`
    ? { ...entry, lastModified: '2026-12-15' }
-   : entry,
+   : entry.url === `${BASE_URL}/games/zero-parades/pass-time` ||
+       entry.url === `${BASE_URL}/games/zero-parades/character-creation`
+     ? { ...entry, lastModified: '2026-12-16' }
+     : entry,
  ),
  ...gameSubPages(mechanicusII),
  ...gameSubPages(romestead),
