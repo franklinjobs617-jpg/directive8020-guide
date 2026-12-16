@@ -296,6 +296,18 @@ export const zeroParades: GameConfig = {
  "Four build archetypes, specific skill picks, Conditioning tips, and first-playthrough advice for Hershel Wilk.",
  },
  {
+ title: "How to Pass Time",
+ href: "/games/zero-parades/pass-time",
+ description:
+ "Use the yellow tree, sleep, side jobs, magazines, and conversations to reach the time you need without wasting pressure.",
+ },
+ {
+ title: "Character Creation",
+ href: "/games/zero-parades/character-creation",
+ description:
+ "Compare Kinetic, Charismatic, Analytical, and Custom starts, then place opening skill points without trapping the run.",
+ },
+ {
  title: "Walkthrough",
  href: "/games/zero-parades/walkthrough",
  description:
