@@ -6,14 +6,14 @@ const guide: PlayerGuideData = {
   game: 'SpaceCraft',
   hub: '/games/spacecraft',
   title: 'SpaceCraft Roadmap: Major Update 2 and What Comes Next',
-  description: 'The verified SpaceCraft roadmap, including the December 15 Major Update 2, Motherships, Season 2, ship trading, progression and Early Access plans.',
+  description: 'SpaceCraft roadmap with the live Major Update 2, Motherships, Horizon season, ship blueprints, trading, and what is known about Early Access and version 1.0.',
   h1: 'SpaceCraft Roadmap and Update Timeline',
   category: 'Roadmap',
-  answer: 'The next confirmed SpaceCraft milestone is Major Update #2 on December 15, 2026. It is announced to add Motherships, Season 2, ship requests and trading, level 7 progression, direct exchange, Chat V2, base-energy priorities, and performance work. It was not yet live when this page was checked on December 14.',
-  checked: '2026-12-14',
+  answer: 'Major Update #2 is live. Shiro Games published the release notes on December 16, 2026, covering Motherships, the Horizon season, ship delivery requests, and reusable ship designs. The developer has not set a date for version 1.0.',
+  checked: '2026-12-26',
   facts: [
-    ['Next milestone', 'Major Update #2'],
-    ['Announced date', 'December 15, 2026'],
+    ['Latest major release', 'Major Update #2'],
+    ['Release notes published', 'December 16, 2026'],
     ['Current phase', 'Steam Early Access'],
   ],
   table: {
@@ -23,37 +23,37 @@ const guide: PlayerGuideData = {
     rows: [
       ['Early Access launch', 'Released June 11, 2026', 'The core exploration, mining, crafting, automation, economy, ships, bases, and corporations are playable.'],
       ['Community Update #2', 'Released November 18, 2026', 'Return now for automated farming, collaborative building, base relocation, Hoverbike, racing, and the Galaxy Map overhaul.'],
-      ['Major Update #2', 'Announced for December 15, 2026', 'Wait for the live patch before planning around Motherships, Season 2, ship requests, or level 7 systems.'],
+      ['Major Update #2', 'Live — release notes published December 16, 2026', 'Check the Mothership Yard permit if you want a mobile base, or use a Ship Request to plan a build around its delivery requirements.'],
       ['Later Early Access work', 'Direction confirmed; dates not promised', 'Expect more content, features, polish, balance, and bug fixes. Do not assume a firm 1.0 date.'],
       ['Version 1.0', 'No fixed release date', 'Buy for the current game, not for an unofficial launch countdown. The store estimate is not a guarantee.'],
     ],
     storeLinks: [
       'https://store.steampowered.com/app/3276050/SpaceCraft/',
       'https://store.steampowered.com/news/app/3276050/view/690899569819517295',
-      'https://steamcommunity.com/app/3276050/allnews',
+      'https://store.steampowered.com/news/app/3276050/view/655999718150635719',
       'https://store.steampowered.com/app/3276050/SpaceCraft/',
       'https://store.steampowered.com/app/3276050/SpaceCraft/',
     ],
   },
   sections: [
     {
-      title: 'What Major Update #2 is announced to add',
-      body: 'The December 10 developer announcement is unusually specific, but every item below remains announced rather than live until the patch can be verified on December 15.',
+      title: 'What shipped in Major Update #2',
+      body: 'The release notes for build v0.7.28341 confirm the features below. Later patches can change individual contract requirements and rewards.',
       points: [
-        'Personal and Corporation Motherships, unlocked with a permit after reaching level 6 in Tech, Exploration, and Science.',
-        'Season 2 rewards and medals when Season 1 ends on December 15.',
-        'Ship requests, weekly procedural blueprint requests, and a Ship Trade Nexus for ships and blueprints.',
-        'Level 7 Technology and Exploration systems, including remote base management and route-chaining ship equipment.',
-        'Player direct exchange, Chat V2, base-energy priorities, performance improvements, and additional progression changes.',
+        'Motherships serve as mobile bases. The developer lists level 6 in Tech, Exploration, and Science before buying the Mothership Yard permit.',
+        'The Horizon season follows Origin. The update introduced equippable leaderboard medals and revised Corporation requests.',
+        'Ship delivery requests check your build against contract requirements. A ship blueprint saves a design that you can build from or use to convert an existing ship if you have the materials.',
+        'A Mothership can dock standard ships for editing and use HyperJumps. Check its Mag-Plasma capacity and available jump range before choosing a destination.',
+        'The Ship Trade Nexus adds a way for players to buy and sell ships and ship blueprints.',
       ],
     },
     {
       title: 'Should you return now or wait?',
-      body: 'Return now if Community Update #2 already solves the activity you wanted, such as automated farming, base relocation, Hoverbike travel, racing, or map resource finding. Wait until the December 15 patch is confirmed live if your decision depends on Motherships, Season 2, ship trading, or level 7 progression.',
+      body: 'Pick the activity you want to try first. Mothership construction has its own unlock path. For a standard ship, a delivery request or a reusable blueprint gives you a separate goal.',
       points: [
-        'Existing player with a corporation: prepare level 6 Tech, Exploration, and Science, but do not claim a Mothership permit before the patch is live.',
-        'Solo builder: Community Update #2 is already usable; evaluate the current game on that released feature set.',
-        'Performance-sensitive player: wait for post-update player reports because the developer describes optimization as ongoing work, not a finished guarantee.',
+        'Returning player pursuing a Mothership: check all three progression levels, then check the permit and Yard in the current build before collecting construction materials.',
+        'Standard-ship builder: pin an active delivery request in the ship editor if you are building for a contract. Check the required materials when applying a saved design.',
+        'Returning after a break: read the latest patch notes before planning around weekly contract requirements or rewards.',
       ],
     },
     {
@@ -78,15 +78,15 @@ const guide: PlayerGuideData = {
   faqs: [
     {
       question: 'When is SpaceCraft Major Update 2?',
-      answer: 'The developer announced Major Update #2 for December 15, 2026. It was still upcoming when this page was checked on December 14.',
+      answer: 'Major Update #2 is live. The developer published the live patch notes on December 16, 2026.',
     },
     {
       question: 'Are Motherships in SpaceCraft now?',
-      answer: 'Not at the December 14 check. Motherships are announced for Major Update #2, so verify the live patch before building plans around them.',
+      answer: 'Yes. Major Update #2 added Motherships and the Mothership Yard. Check the permit requirements before starting construction.',
     },
     {
       question: 'When does SpaceCraft Season 2 start?',
-      answer: 'The announcement says Season 1 ends and Season 2 begins on December 15, 2026.',
+      answer: 'Horizon is the new season introduced with Major Update #2. The live patch notes also confirm the end of Origin.',
     },
     {
       question: 'Does SpaceCraft have a full 1.0 release date?',
@@ -98,7 +98,8 @@ const guide: PlayerGuideData = {
     },
   ],
   sources: [
-    ['Official Steam news — SpaceCraft Major Update #2 announcement', 'https://steamcommunity.com/app/3276050/allnews'],
+    ['Official Steam news — Major Update #2 release notes', 'https://store.steampowered.com/news/app/3276050/view/655999718150635719'],
+    ['Official Steam news — later patches', 'https://steamcommunity.com/app/3276050/allnews'],
     ['Official Steam store — Early Access state and development direction', 'https://store.steampowered.com/app/3276050/SpaceCraft/'],
     ['Official Steam news — Community Update #2 release', 'https://store.steampowered.com/news/app/3276050/view/690899569819517295'],
   ],
