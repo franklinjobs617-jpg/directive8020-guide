@@ -60,7 +60,7 @@ const searchIntentRows = [
   },
   {
     query: "SpaceCraft roadmap",
-    answer: "Major Update #2 is announced for December 15, 2026. Check the roadmap for Motherships, Season 2, ship trading, progression, and live-versus-announced status.",
+    answer: "Major Update #2 is live. Check the roadmap for Motherships, the Horizon season, ship delivery requests, and reusable ship designs.",
     href: "/games/spacecraft/roadmap",
     label: "Roadmap",
   },
