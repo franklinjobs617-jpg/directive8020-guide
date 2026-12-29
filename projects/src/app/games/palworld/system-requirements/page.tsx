@@ -1,11 +1,11 @@
 import Link from "next/link";
-import { BlufBox, SearchAnswerPanel, StatusPanel } from "@/components/guide-blocks";
+import { BlufBox, SearchAnswerPanel } from "@/components/guide-blocks";
 import { PalworldArticle } from "@/components/palworld-article";
 import { createPalworldMetadata, palworldImages, palworldSpecRows } from "@/lib/palworld";
 
 const title = "Palworld System Requirements: PC Specs & How Many GB It Needs";
 const description =
-  "Official Palworld minimum and recommended PC specs from Steam, how many GB the game needs (40GB), Steam Deck and mobile support, and what the bigger 1.0 map means for performance.";
+  "Check current Palworld PC requirements, compare minimum and recommended hardware, and see why Steam lists 40 GB of free SSD space.";
 const canonical = "/games/palworld/system-requirements";
 
 export const metadata = createPalworldMetadata({
@@ -19,51 +19,51 @@ const faqs = [
   {
     question: "What are the minimum requirements to run Palworld?",
     answer:
-      "Officially: Windows 10 64-bit, an Intel Core i5-3570K (or equivalent quad-core), 16GB RAM, an Nvidia GeForce GTX 1050 (2GB), DirectX 11, and 40GB of storage. This is a modest bar by 2026 standards — most gaming PCs from the last decade should meet it.",
+      "Steam lists 64-bit Windows 10, an Intel Core i5-9400F, 16 GB RAM, a GeForce GTX 1660, DirectX 11, broadband internet, and 40 GB free on an SSD.",
   },
   {
     question: "How many GB is Palworld? How much storage does it need?",
     answer:
-      "Palworld's official Steam listing requires 40GB of free storage space (SSD strongly recommended), the same figure for both minimum and recommended specs. This covers the base install — Pocketpair has not published a separate, larger download size specifically for the 1.0 update, so budget for roughly 40GB total unless Steam shows a different number on your account.",
+      "Steam lists 40 GB of available SSD space for both tiers. Use that figure to check the free space on your install drive. The download size and extra space needed for a particular update can differ.",
   },
   {
     question: "What are the recommended specs for smooth performance?",
     answer:
-      "Officially: an Intel Core i9-9900K (or equivalent 8-core), 32GB RAM, and an Nvidia GeForce RTX 2070. The jump from minimum to recommended is unusually large — 32GB RAM in particular is a high bar most mid-range gaming PCs from this era do not meet.",
+      "Steam recommends 64-bit Windows 11, an Intel Core i5-12400 or AMD Ryzen 5 5600X, 32 GB RAM, and a GeForce RTX 3060 Ti or Radeon RX 6700 XT. DirectX, network, and SSD requirements are the same for both tiers.",
   },
   {
-    question: "Did Palworld 1.0 need a beefier PC than the Early Access version?",
+    question: "Which requirements should I use for Palworld 1.0?",
     answer:
-      "No official change to the published minimum/recommended specs came with the July 10, 2026 1.0 launch. That said, the World Tree region and Sky Islands roughly double the map, so real-world performance (not the official minimum bar) can be more demanding than Early Access, especially with a full base and many Pals active.",
+      "Use the current storefront requirements. Steam lists the GTX 1660 as the minimum GPU. Pocketpair notes that performance can vary with the number of active Pals.",
   },
   {
     question: "Can Palworld run on Steam Deck?",
     answer:
-      "Palworld is not currently Deck Verified by Valve, but many players report it runs on Steam Deck with adjusted settings. Battery life and frame rate will be below desktop performance given the minimum-spec GPU requirement already sits above the Deck's integrated graphics in demanding scenes.",
+      "Valve currently lists Palworld as Steam Deck Verified. Check the compatibility details on Steam for handheld-specific information.",
   },
   {
     question: "Is Palworld playable on mobile?",
     answer:
-      "Pocketpair's official site lists mobile (iOS/Android) as a supported platform alongside PC, PlayStation 5, and Xbox. Mobile hardware requirements have not been published in the same detail as PC specs — check your device's app store listing for compatibility.",
+      "Palworld Mobile is a separate game from KRAFTON's PUBG Studios. Use the mobile game's official site for its availability and device requirements.",
   },
 ];
 
 const searchIntentRows = [
   {
     query: "Palworld minimum requirements",
-    answer: "i5-3570K, 16GB RAM, GTX 1050 (2GB), DirectX 11, 40GB storage.",
+    answer: "i5-9400F, 16 GB RAM, GTX 1660, DirectX 11, and 40 GB free on an SSD.",
     href: "#specs",
     label: "Minimum",
   },
   {
     query: "Palworld recommended requirements",
-    answer: "i9-9900K, 32GB RAM, RTX 2070, 40GB storage.",
+    answer: "i5-12400 or Ryzen 5 5600X, 32 GB RAM, and RTX 3060 Ti or RX 6700 XT.",
     href: "#specs",
     label: "Recommended",
   },
   {
     query: "Will Palworld 1.0 need better specs",
-    answer: "No official change announced yet; the bigger 1.0 map may affect real-world performance even if the official minimum stays the same.",
+    answer: "Compare your PC against the current storefront requirements before relying on an older guide.",
     href: "#will-1-0-change-this",
     label: "1.0 impact",
   },
@@ -89,16 +89,17 @@ export default function PalworldSystemRequirementsPage() {
     >
       <SearchAnswerPanel
         title="What PC specs do you need to run Palworld?"
-        answer="Minimum: Windows 10 64-bit, Intel i5-3570K, 16GB RAM, GTX 1050 (2GB), 40GB storage. Recommended: Intel i9-9900K, 32GB RAM, RTX 2070. These are the official Steam-listed specs as of July 2026 — Pocketpair has not announced a change for the 1.0 release."
+        answer="Steam lists an i5-9400F, a GTX 1660, and 16 GB RAM as the minimum. Both PC tiers require 40 GB free on an SSD. Compare the rest of your system against the table below."
         intentRows={searchIntentRows}
         jumpLinks={jumpLinks}
       />
 
       <BlufBox title="Quick Verdict">
         <p>
-          <strong>The minimum spec is easy to hit; the recommended spec is a big jump, especially the 32GB RAM.</strong>{" "}
-          If your PC is from the last five years with a mid-range GPU, you will likely land somewhere between
-          minimum and recommended — playable, but not maxed out.
+          <strong>Check your graphics card and install drive before you download.</strong>{" "}
+          A PC with a GTX 1660 and 16 GB RAM matches those two minimum entries. If you use a hard drive,
+          choose an SSD with at least 40 GB free. Compare your processor and Windows version in the table
+          before deciding which tier you meet.
         </p>
       </BlufBox>
 
@@ -124,32 +125,40 @@ export default function PalworldSystemRequirementsPage() {
             </tbody>
           </table>
         </div>
+        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+          Checked December 29, 2026 against{" "}
+          <a href="https://store.steampowered.com/app/1623730/Palworld/" className="text-foreground underline">
+            Steam
+          </a>{" "}
+          and the{" "}
+          <a href="https://store.epicgames.com/p/palworld-e691bb" className="text-foreground underline">
+            Epic Games Store
+          </a>.
+        </p>
       </section>
 
       <section id="will-1-0-change-this" className="my-10">
-        <h2 className="mb-4 text-xl font-bold text-foreground">Will Palworld 1.0 Need a Better PC?</h2>
+        <h2 className="mb-4 text-xl font-bold text-foreground">Which Specs Apply to Palworld 1.0?</h2>
         <p className="text-sm leading-relaxed text-muted-foreground">
-          Pocketpair has not published updated official specs for the July 10, 2026 1.0 release. That said, the
-          World Tree region and a second major island roughly double the playable map, and the update adds the
-          largest batch of new Pals the game has seen. Even if the official minimum/recommended numbers do not
-          change, real-world performance in busy bases, PvP, and the new zones may be more demanding than the
-          Early Access baseline. Check the{" "}
+          The table reflects the current Windows release. Pocketpair notes that performance can vary with
+          the number of active Pals. If you are comparing older benchmarks, check their game version and
+          whether the test was done around a busy base. See the{" "}
           <Link href="/games/palworld/1-0-release-date" className="text-foreground underline">
             1.0 release date guide
           </Link>{" "}
-          and the official Steam page close to launch for any spec updates.
+          for the release timeline.
         </p>
       </section>
 
       <section id="other-platforms" className="my-10">
         <h2 className="mb-4 text-xl font-bold text-foreground">Console, Steam Deck, and Mobile</h2>
         <p className="text-sm leading-relaxed text-muted-foreground">
-          On PlayStation 5 and Xbox Series X|S, Palworld runs on fixed console hardware — no configuration
-          needed beyond storage space. Xbox One support exists but expect the lowest settings tier and reduced
-          resolution. Palworld is not currently Deck Verified by Valve, though many players report it runs on
-          Steam Deck with adjusted settings and reduced battery life. Mobile (iOS/Android) is listed as a
-          supported platform on Pocketpair&apos;s official site — check your device&apos;s app store listing for
-          specific hardware requirements.
+          PlayStation and Xbox players should check their console storefront for available versions and
+          storage details. Steam currently marks Palworld as Deck Verified. For phone and tablet information,
+          see the separate{" "}
+          <a href="https://www.palworldmobile.com/en" className="text-foreground underline">
+            Palworld Mobile site
+          </a>.
         </p>
       </section>
     </PalworldArticle>
