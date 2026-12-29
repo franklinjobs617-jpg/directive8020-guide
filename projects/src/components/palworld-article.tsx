@@ -33,6 +33,7 @@ interface PalworldArticleProps {
   faqs: FAQItem[];
   children: ReactNode;
   showSources?: boolean;
+  lastModified?: string;
 }
 
 // UPDATE (2026-07-06): real official Steam screenshots/capsule art were
@@ -50,6 +51,7 @@ export function PalworldArticle({
   faqs,
   children,
   showSources = true,
+  lastModified = palworldLastModified,
 }: PalworldArticleProps) {
   const breadcrumbItems =
     canonical === palworld.hubPath
@@ -72,7 +74,7 @@ export function PalworldArticle({
           description,
           url: canonical,
           datePublished: palworld.releaseDate,
-          dateModified: palworldLastModified,
+          dateModified: lastModified,
           imageUrl: heroImage,
           game: palworld,
         })}
@@ -89,7 +91,7 @@ export function PalworldArticle({
           {description}
         </p>
         <p className="mb-8 text-xs font-medium uppercase tracking-wide text-muted-foreground">
-          Last updated: {new Date(palworldLastModified).toLocaleDateString("en-US", {
+          Last updated: {new Date(lastModified).toLocaleDateString("en-US", {
             year: "numeric",
             month: "long",
             day: "numeric",
