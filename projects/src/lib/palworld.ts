@@ -53,11 +53,11 @@ export const palworldQuickFacts = [
 // original 2024 Early Access launch; Pocketpair has not announced a spec
 // bump for 1.0 as of this writing.
 export const palworldSpecRows = [
-  ["OS", "Windows 10 64-bit", "Windows 10 64-bit"],
-  ["CPU", "Intel Core i5-3570K 3.4 GHz (4-core)", "Intel Core i9-9900K 3.6 GHz (8-core)"],
+  ["OS", "Windows 10 (64-bit)", "Windows 11 (64-bit)"],
+  ["CPU", "Intel Core i5-9400F", "Intel Core i5-12400 or AMD Ryzen 5 5600X"],
   ["RAM", "16 GB", "32 GB"],
-  ["GPU", "Nvidia GeForce GTX 1050 (2GB)", "Nvidia GeForce RTX 2070"],
-  ["Storage", "40 GB available space (SSD strongly recommended)", "40 GB available space (SSD recommended)"],
+  ["GPU", "GeForce GTX 1660", "GeForce RTX 3060 Ti or Radeon RX 6700 XT"],
+  ["Storage", "40 GB free on an SSD", "40 GB free on an SSD"],
   ["DirectX", "Version 11", "Version 11"],
   ["Network", "Broadband Internet connection", "Broadband Internet connection"],
 ];
