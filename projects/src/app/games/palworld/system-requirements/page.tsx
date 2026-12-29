@@ -86,6 +86,8 @@ export default function PalworldSystemRequirementsPage() {
       heroImage={palworldImages.siteHero}
       heroAlt="Palworld system requirements PC specs"
       faqs={faqs}
+      lastModified="2026-12-29"
+      showSources={false}
     >
       <SearchAnswerPanel
         title="What PC specs do you need to run Palworld?"
