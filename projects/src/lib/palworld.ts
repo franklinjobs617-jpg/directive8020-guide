@@ -48,10 +48,7 @@ export const palworldQuickFacts = [
   ["Save Data", "Not wiped for 1.0 — fresh start optional, not required"],
 ];
 
-// Official Steam-listed PC specs. Consistent across gamesystemrequirements.com,
-// PCGamesN, and PC Guide as of 2026-07 — these have not changed since the
-// original 2024 Early Access launch; Pocketpair has not announced a spec
-// bump for 1.0 as of this writing.
+// Current Windows requirements shown on Steam and Epic Games Store.
 export const palworldSpecRows = [
   ["OS", "Windows 10 (64-bit)", "Windows 11 (64-bit)"],
   ["CPU", "Intel Core i5-9400F", "Intel Core i5-12400 or AMD Ryzen 5 5600X"],
