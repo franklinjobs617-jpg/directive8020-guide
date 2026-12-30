@@ -6,7 +6,7 @@ const guide: PlayerGuideData = {
   game: 'Starminer',
   hub: '/games/starminer',
   title: 'Starminer Roadmap 2026: Live Features and Future Plans',
-  description: 'Check Starminer's live Early Access features, what patch 0.33.14.0 changed, and whether multiplayer has a release date.',
+  description: 'Check current Starminer Early Access features, what patch 0.33.14.0 changed, and whether multiplayer has a release date.',
   h1: 'Starminer Roadmap and Version Progress',
   category: 'Roadmap',
   answer: 'Starminer is in Early Access. Patch 0.33.14.0 added Chinese language support and more missions in December. The developer also named co-op and PvP for the next update. Multiplayer has no announced release date, and the current patch does not add it.',
