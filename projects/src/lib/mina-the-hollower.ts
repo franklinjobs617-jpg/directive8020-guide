@@ -55,7 +55,8 @@ export const minaQuickFacts = [
 ];
 
 export const minaWindowsSpecs = [
- ['OS', 'Windows 8 or later'],
+ ['Game OS minimum', 'The Steam game listing says 64-bit Windows 8 or later.'],
+ ['Supported Steam client', '64-bit Windows 10 or later. Valve ended Windows 8 support in 2024 and 32-bit Windows support in 2026.'],
  ['Processor', 'Intel Core 4th generation (Haswell, 2013) / AMD Bulldozer (2011)'],
  ['Memory', '4 GB RAM'],
  ['Graphics', 'Intel HD 5000 (2013) / Radeon HD 7000 (2012) / Nvidia 900 Series (Maxwell, 2014)'],
@@ -65,9 +66,9 @@ export const minaWindowsSpecs = [
 ];
 
 export const minaMacLinuxSpecs = [
- ['macOS minimum', 'macOS 11 or later, Apple M1 or later, 4 GB RAM, 860 MB storage.'],
- ['Linux minimum', 'Intel Core 4th generation / AMD Bulldozer, 4 GB RAM, Intel HD 5000 / Radeon HD 7000 / Nvidia 900 Series, 860 MB storage.'],
- ['64-bit note', 'Steam lists a 64-bit processor and operating system for PC requirements.'],
+ ['macOS game minimum', 'macOS 11, Apple M1, 4 GB RAM, and 860 MB of available storage.'],
+ ['Steam client on macOS', 'macOS 12 or later. The Steam client no longer runs on macOS 11.'],
+ ['Linux minimum', '64-bit Linux with glibc 2.36 or later, Intel Core 4th generation / AMD Bulldozer, 4 GB RAM, Intel HD 5000 / Radeon HD 7000 / Nvidia 900 Series, and 860 MB of available storage.'],
  ['Controller', 'Steam lists full controller support.'],
  ['Cloud', 'Steam lists Steam Cloud support.'],
 ];
@@ -661,21 +662,21 @@ export const minaSpecActionRows = [
  {
  step: '1. Compare your PC to the Steam minimum tier first',
  doThis: 'Match your CPU, RAM, GPU, DirectX, and storage to the Steam minimum line before assuming the game will run.',
- why: 'Steam lists Windows 8+, 4 GB RAM, DirectX 12, and 860 MB storage. Missing any one of these is a real compatibility risk.',
+ why: 'The game lists 4 GB RAM, DirectX 12, and 860 MB of available storage on Windows.',
  },
  {
- step: '2. Note the 64-bit requirement',
- doThis: 'Check that your OS install is 64-bit and that you are running a 64-bit build of Steam.',
- why: 'Steam requires a 64-bit processor and operating system for the PC requirements.',
+ step: '2. Check the Steam client on Windows',
+ doThis: 'Open Settings → System → About to confirm that you run 64-bit Windows 10 or later.',
+ why: 'The game’s Windows 8 listing does not reflect current Steam client support.',
  },
  {
  step: '3. Confirm Mac or Linux support before buying',
- doThis: 'If you play on macOS or Linux, confirm Apple M1 or later and your Linux distro meet the listed minimums before purchase.',
- why: 'Steam lists macOS 11+ with Apple M1+ and a Linux minimum that matches the Windows tier. The minimum is not the same as "any Mac."',
+ doThis: 'On Mac, open About This Mac and check your macOS and chip. On Linux, run ldd --version to see your glibc version.',
+ why: 'Use macOS 12 or later with Apple M1 or newer for Steam. The native Linux build lists glibc 2.36 or later.',
  },
  {
- step: '4. Test controller and Steam Cloud before launch',
- doThis: 'Plug in a controller and confirm Steam Cloud is enabled for your account before launch night.',
+ step: '4. Check your controller and Steam Cloud',
+ doThis: 'Connect your controller and confirm Steam Cloud is enabled before starting your first session.',
  why: 'Both features are listed on Steam, but live setup steps are the only way to know they work for your account and region.',
  },
  {
@@ -686,11 +687,11 @@ export const minaSpecActionRows = [
 ];
 
 export const minaSpecStatusItems = [
- { label: 'Windows minimum', value: 'Windows 8+, 4 GB RAM, DirectX 12, 860 MB storage.', status: 'verified' as const },
+ { label: 'Steam on Windows', value: '64-bit Windows 10 or later, with 4 GB RAM, DirectX 12, and 860 MB of storage for the game.', status: 'verified' as const },
  { label: 'Recommended tier', value: 'Steam does not list a detailed recommended tier yet.', status: 'needs-check' as const },
  { label: '64-bit requirement', value: 'Steam requires a 64-bit processor and operating system.', status: 'verified' as const },
- { label: 'macOS support', value: 'macOS 11+ with Apple M1 or later and 4 GB RAM.', status: 'verified' as const },
- { label: 'Linux support', value: 'Same minimum tier as Windows, with full controller support.', status: 'verified' as const },
+ { label: 'Steam on Mac', value: 'macOS 12 or later, Apple M1 or newer, and 4 GB RAM.', status: 'verified' as const },
+ { label: 'Native Linux', value: '64-bit with glibc 2.36 or later.', status: 'verified' as const },
  { label: 'Controller and Cloud', value: 'Steam lists full controller support and Steam Cloud.', status: 'verified' as const },
 ];
 
@@ -703,18 +704,32 @@ export const minaSpecSourceRows = [
  note: 'Use for the Windows minimum line and to justify the lightweight-specs framing.',
  },
  {
- claim: 'Steam requires a 64-bit processor and operating system for the PC requirements.',
- source: 'Steam store system requirements',
+ claim: 'Valve no longer supports the Steam client on Windows 8 or 8.1.',
+ source: 'Steam Support: Windows 7 and Windows 8',
  status: 'verified' as const,
- href: minaSteamUrl,
- note: 'Use for the 64-bit note in the requirements table.',
+ href: 'https://help.steampowered.com/en/faqs/view/4784-4F2B-1321-800A',
+ note: 'Use Windows 10 or later for Steam.',
  },
  {
- claim: 'Steam lists macOS 11+ with Apple M1+ and Linux minimum support.',
+ claim: 'Valve ended Steam client support for 32-bit Windows in January 2026.',
+ source: 'Steam Support: 32-bit Windows',
+ status: 'verified' as const,
+ href: 'https://help.steampowered.com/en/faqs/view/49A1-B944-48B8-FF00',
+ note: 'On Windows, check that your operating system is 64-bit.',
+ },
+ {
+ claim: 'The Steam client no longer runs on macOS 11 Big Sur.',
+ source: 'Steam Support: macOS 11',
+ status: 'verified' as const,
+ href: 'https://help.steampowered.com/en/faqs/view/659D-A19E-018A-81A6',
+ note: 'Check your macOS version separately from the Apple M1 hardware minimum.',
+ },
+ {
+ claim: 'The game lists Apple M1 on macOS and 64-bit Linux with glibc 2.36 or later.',
  source: 'Steam store system requirements',
  status: 'verified' as const,
  href: minaSteamUrl,
- note: 'Use for the Mac and Linux minimum lines, not for a recommended tier.',
+ note: 'Check your Linux distro’s glibc version before buying the game for an older system.',
  },
  {
  claim: 'Steam lists full controller support and Steam Cloud.',
@@ -728,32 +743,32 @@ export const minaSpecSourceRows = [
  source: 'Steam store system requirements',
  status: 'needs-check' as const,
  href: minaSteamUrl,
- note: 'Re-check Steam after launch; do not invent a recommended tier on this page.',
+ note: 'Use the published game minimums when comparing hardware.',
  },
 ];
 
 export const minaSpecSearchIntent = [
  {
  query: 'Mina the Hollower system requirements',
- answer: 'Steam lists Windows 8+, 4 GB RAM, DirectX 12, and 860 MB storage. A detailed recommended tier is not published yet.',
+ answer: 'Use 64-bit Windows 10 or later for a supported Steam setup. The game lists 4 GB RAM, DirectX 12, and 860 MB of storage.',
  href: '#windows-minimum',
  label: 'Requirements',
  },
  {
  query: 'Mina the Hollower Mac',
- answer: 'Yes. Steam lists macOS 11+ with Apple M1 or later, 4 GB RAM, and 860 MB storage.',
+ answer: 'Use macOS 12 or later with Apple M1 or newer for Steam. The game lists 4 GB RAM and 860 MB of storage.',
  href: '#mac-linux',
  label: 'Mac',
  },
  {
  query: 'Mina the Hollower Linux',
- answer: 'Yes. The Linux minimum matches the Windows minimum line, with full controller support and Steam Cloud.',
+ answer: 'Native Linux requires a 64-bit system with glibc 2.36 or later. Check your distro version if you are on an older release.',
  href: '#mac-linux',
  label: 'Linux',
  },
  {
  query: 'Mina the Hollower recommended specs',
- answer: 'Steam does not list a detailed recommended tier yet. Re-check Steam after launch for an updated line.',
+ answer: 'Steam lists the minimum hardware but gives no separate recommended CPU, GPU, or performance target.',
  href: '#windows-minimum',
  label: 'Recommended',
  },
