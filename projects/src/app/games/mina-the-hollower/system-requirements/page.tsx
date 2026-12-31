@@ -22,7 +22,7 @@ import {
 
 const title = 'Mina the Hollower System Requirements - PC, Mac & Linux Specs';
 const description =
- 'Official Mina the Hollower system requirements from Steam: Windows 8+, 4 GB RAM, DirectX 12, 860 MB storage, macOS 11 with M1, Linux support, controller, and Steam Cloud.';
+ 'Check Mina the Hollower’s PC, Mac, and Linux specs, including which Windows and macOS versions Steam supports and the game’s glibc 2.36 minimum.';
 const canonical = '/games/mina-the-hollower/system-requirements';
 
 export const metadata = createMinaMetadata({
@@ -36,17 +36,21 @@ const faqs = [
  {
  question: 'What are Mina the Hollower minimum PC specs?',
  answer:
- 'Steam lists Windows 8 or later, Intel Core 4th generation or AMD Bulldozer, 4 GB RAM, Intel HD 5000 or Radeon HD 7000 or Nvidia 900 Series graphics, DirectX 12, and 860 MB storage.',
+ 'For a supported Steam setup, use 64-bit Windows 10 or later. The game lists an Intel Core 4th generation or AMD Bulldozer CPU, 4 GB RAM, Intel HD 5000 or Radeon HD 7000 or Nvidia 900 Series graphics, DirectX 12, and 860 MB of available storage.',
  },
  {
  question: 'Does Mina the Hollower have recommended PC specs?',
  answer:
- 'Steam does not list a detailed recommended tier yet; it only notes a 64-bit processor and operating system.',
+ 'Steam lists a 64-bit processor and operating system in the Windows recommended section. It does not publish a separate recommended CPU, GPU, or performance target.',
  },
  {
  question: 'Does Mina the Hollower support Mac?',
  answer:
- 'Yes. Steam lists macOS 11 or later, Apple M1 or later, 4 GB RAM, and 860 MB storage as the Mac minimum.',
+ 'Yes. The game lists macOS 11, Apple M1, 4 GB RAM, and 860 MB of storage as minimums. The Steam client no longer runs on macOS 11, so use macOS 12 or later for Steam.',
+ },
+ {
+ question: 'What does Mina the Hollower require on Linux?',
+ answer: 'The Steam listing requires a 64-bit Linux system with glibc 2.36 or later. Check your distro version before buying if you use an older Linux release.',
  },
  {
  question: 'Does Mina the Hollower support controller?',
@@ -68,16 +72,16 @@ export default function MinaSystemRequirementsPage() {
  >
  <BlufBox title="Specs Answer">
  <p>
- <strong>Mina the Hollower has lightweight minimum specs by modern PC standards.</strong>{' '}
- Steam lists 4 GB RAM, 860 MB storage, DirectX 12 on Windows, and
- support for Windows, macOS, and Linux. The detailed recommended tier
- is not published yet, so this page does not invent one.
+ <strong>Check your operating system before buying on Steam.</strong>{' '}
+ Use 64-bit Windows 10 or later, or macOS 12 or later on an Apple M1 or newer.
+ For native Linux, check for 64-bit and glibc 2.36 or later. The game lists 4 GB RAM
+ and 860 MB of available storage across all three systems.
  </p>
  </BlufBox>
 
  <SearchAnswerPanel
  title="Mina the Hollower Specs Quick Answer"
- answer="Steam lists Windows 8+, 4 GB RAM, DirectX 12, 860 MB storage, macOS 11+ with Apple M1+, and Linux support. A detailed recommended tier is not published yet, so do not assume high settings."
+ answer="The game lists 4 GB RAM and 860 MB of storage. Steam supports 64-bit Windows 10 or later and macOS 12 or later. The native Linux build requires glibc 2.36 or later."
  intentRows={minaSpecSearchIntent}
  jumpLinks={minaSpecJumpLinks}
  />
@@ -89,7 +93,7 @@ export default function MinaSystemRequirementsPage() {
  <ArticleImage
  src={minaImages.screenshot2}
  alt="Mina the Hollower Windows minimum specs"
- caption="Steam lists a clear Windows minimum, but no detailed recommended performance target yet."
+ caption="Check the game’s hardware minimums and the Steam client’s Windows requirements before buying."
  />
  </section>
 
