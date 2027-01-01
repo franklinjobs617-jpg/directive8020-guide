@@ -138,6 +138,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
  ),
  ...gameSubPages(mechanicusII),
  ...gameSubPages(romestead),
+ { url: `${BASE_URL}/games/romestead/move-buildings`, lastModified: '2027-01-01', changeFrequency: 'monthly', priority: 0.68 },
  ...gameSubPages(paralives),
  ...gameSubPages(minaTheHollower),
  ...gameSubPages(firstLight007),

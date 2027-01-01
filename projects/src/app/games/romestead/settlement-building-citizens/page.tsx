@@ -79,6 +79,7 @@ const jumpLinks = [
  { href: '#build-order', label: 'Build order' },
  { href: '#citizen-jobs', label: 'Citizen jobs' },
  { href: '#night-defense', label: 'Night defense' },
+ { href: '/games/romestead/move-buildings', label: 'Move an existing building' },
  { href: '/games/romestead/beginner-guide', label: 'Beginner guide' },
  { href: '/games/romestead/multiplayer-coop', label: 'Co-op roles' },
 ];
