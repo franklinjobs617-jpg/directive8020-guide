@@ -18,8 +18,8 @@ const issues = [
  {
   title: 'Stuck at Final Chase -Trailer Will Not Unhook',
   severity: 'high',
-  fix: 'This is the #1 stuck point. The game gives zero prompts about unhooking the trailer. Here is the exact fix:<br/><br/>1. After hiding in the trailer and waiting for the man to enter the house, <strong>both players jump out</strong>.<br/>2. <strong>Only ONE player approaches the hitch</strong> (the connection point between car and trailer). If both players crowd the hitch, the interaction prompt may not appear.<br/>3. Walk slowly toward the hitch from the side. Stop and wait -the prompt can take a moment to register.<br/>4. If the prompt still does not appear: <strong>step away, stop pressing all buttons, and re-approach from a clean angle</strong> (directly from the driver\'s side).<br/>5. Once the trailer is unhooked, both players get in the car and drive.<br/><br/><strong>Do NOT try to escape on foot.</strong> You must use the car. Do NOT drive with the trailer attached -the car stalls instantly.',
-  note: 'This is not a bug -it is a deliberate puzzle with poor communication. The developer intended for players to figure out the unhook step themselves.',
+  fix: 'If the trailer is still attached, have one player approach the hitch while the other keeps clear. If the interaction prompt is missing, step away and approach again from the side. Once the trailer is disconnected, have both players get into the car.<br/><br/>If the car has already crashed and rolled over, check that both players have the current Steam build before retrying that section.',
+  note: 'Approaching the hitch again is a player workaround. Rayll’s June 13 patch addressed the separate softlock after a crash and rollover.',
  },
  {
   title: 'Matchmaking Not Working -Cannot Find a Partner',
@@ -57,6 +57,20 @@ export default function FearsToFathomTroubleshootingPage() {
     Scratch Creek launched June 10, 2026 with a few rough edges. Here are fixes for
     the most common issues reported by players on Steam, Reddit, and community discussions.
    </p>
+
+   <section aria-labelledby="car-stuck" className="mt-6 rounded-lg border border-border bg-mist p-5">
+    <h2 id="car-stuck" className="text-lg font-bold text-foreground">If the car or trailer is stuck</h2>
+    <p className="mt-2 text-sm leading-relaxed text-foreground">
+     <strong>Trailer still attached:</strong> Have one player check for the hitch prompt while the other moves clear. If there is no prompt, try approaching the hitch again from the side.
+    </p>
+    <p className="mt-2 text-sm leading-relaxed text-foreground">
+     <strong>Car crashed and rolled over:</strong> Rayll fixed a softlock for this case in the June 13, 2026 patch. Have both players check Steam for updates. If it still happens on the current build, note whether it occurred before or after the crash and report it through the <a className="font-semibold underline underline-offset-2" href="https://help.steampowered.com/en/wizard/HelpWithGameTechnicalIssue?appid=4121170">Steam support page</a>.
+    </p>
+    <p className="mt-3 text-sm">
+     <a className="font-semibold underline underline-offset-2" href="https://steamcommunity.com/app/4121170/allnews/">Rayll’s Scratch Creek patch notes</a>
+     <span className="ml-2 text-muted-foreground">Checked <time dateTime="2027-01-02">January 2, 2027</time>.</span>
+    </p>
+   </section>
 
    <div className="mt-6 space-y-6">
     {issues.map((issue) => (
